@@ -1,0 +1,13 @@
+user
+1- signup   done
+2- login
+3- get user profile
+
+
+blogs
+1- add blog
+2- update blog
+3- delete blog
+4- get all blogs
+5- get user blogs
+6- get blogs by id
